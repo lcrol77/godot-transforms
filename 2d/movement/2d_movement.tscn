@@ -2,7 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://cdoenvheihha2" path="res://2d/shared/blueprint_paper/blueprint_paper.tscn" id="1_4plym"]
 [ext_resource type="PackedScene" uid="uid://bmmoiyghi1o6l" path="res://2d/shared/mrg/mr_g.tscn" id="2_0tw4s"]
-[ext_resource type="Script" path="res://2d/shared/mrg/player.gd" id="3_psjgc"]
+[ext_resource type="Script" uid="uid://jvhec73b0f2m" path="res://2d/shared/mrg/player.gd" id="3_psjgc"]
 [ext_resource type="PackedScene" uid="uid://bpaq6u72gcawi" path="res://2d/shared/axis_arrows/axis_arrows.tscn" id="4_cc1nr"]
 [ext_resource type="PackedScene" uid="uid://bmeaswwdwxeuq" path="res://2d/shared/input_visualization.tscn" id="5_d3d63"]
 [ext_resource type="PackedScene" uid="uid://dhin4dbtgbfca" path="res://2d/shared/title_lable.tscn" id="5_x2irj"]
